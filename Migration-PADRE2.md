@@ -36,6 +36,7 @@ sudo cp -r /home/jean/tomcat7/data/ne-risk-gn2_10-datadir/ /var/lib/tomcat-niger
 ```
 
 Remove index and spatial index
+
 Remove `data/metadata_subversion` (conflit avec la variable geonet:dburl)
 
 Add line in tomcat conf
